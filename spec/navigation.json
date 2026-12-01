@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "label": "Overview",
+      "document": "research-notes/overview"
+    },
+    {
+      "label": "Claim evidence",
+      "document": "research-notes/claim-evidence"
+    }
+  ]
+}

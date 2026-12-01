@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "kind": "requirement-evidence",
+  "revision": "3d056fe88088d15fce17a31f23245e3325be08d9",
+  "features": [
+    "claim-evidence"
+  ],
+  "cases": {
+    "CE-001": {
+      "requirements": [
+        "claim-evidence#CE-FR-001",
+        "claim-evidence#CE-SC-001"
+      ]
+    },
+    "CE-002": {
+      "requirements": [
+        "claim-evidence#CE-FR-002",
+        "claim-evidence#CE-SC-001"
+      ]
+    },
+    "CE-003": {
+      "requirements": [
+        "claim-evidence#CE-FR-003",
+        "claim-evidence#CE-SC-001"
+      ]
+    },
+    "CE-004": {
+      "requirements": [
+        "claim-evidence#CE-FR-004",
+        "claim-evidence#CE-SC-001"
+      ]
+    },
+    "CE-005": {
+      "requirements": [
+        "claim-evidence#CE-FR-005",
+        "claim-evidence#CE-SC-001"
+      ]
+    },
+    "CE-006": {
+      "requirements": [
+        "claim-evidence#CE-FR-006",
+        "claim-evidence#CE-SC-001"
+      ]
+    },
+    "CE-007": {
+      "requirements": [
+        "claim-evidence#CE-FR-007",
+        "claim-evidence#CE-SC-001"
+      ]
+    },
+    "CE-008": {
+      "requirements": [
+        "claim-evidence#CE-FR-008",
+        "claim-evidence#CE-SC-001"
+      ]
+    },
+    "CE-009": {
+      "requirements": [
+        "claim-evidence#CE-FR-009",
+        "claim-evidence#CE-SC-001"
+      ]
+    },
+    "CE-010": {
+      "requirements": [
+        "claim-evidence#CE-FR-010",
+        "claim-evidence#CE-SC-001"
+      ]
+    }
+  },
+  "tasks": {},
+  "results": null
+}

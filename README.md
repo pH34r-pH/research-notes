@@ -39,6 +39,10 @@ The [Visual Intuition Atlas](notebooks/visual_intuition_atlas.ipynb) is a compan
 
 For the larger map, use the [Wiki](https://github.com/pH34r-pH/research-notes/wiki), [research chronology](CHRONOLOGY.md), and [concept index](reference/index.md).
 
+## Living specification
+
+The claim evidence check (`scripts/claim_evidence.py`) is described in [`spec/features/claim-evidence/index.md`](spec/features/claim-evidence/index.md), written in present tense, with `build/claim-evidence/plan.md` and `tests.md` beside it and `onboarding.json` recording the mapping. It is the only area mapped so far; the articles, notebooks, publication validator and everything else keep their existing documentation, scripts and tests as authority. Change mapped behavior spec-first: edit the specification, then the plan and test contract, then a failing test, then the code. The `Research Notes publication validation` workflow checks the specification layout and onboarding record.
+
 ## How claims are marked
 
 - **✓ Formal checkpoint** — established mathematically under explicit assumptions.
