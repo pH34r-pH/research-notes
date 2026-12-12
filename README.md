@@ -7,6 +7,8 @@
 
 **An evolving research record on representation, geometry, information, and computation in neural systems.**
 
+[**Architecture and first use**](docs/architecture-guide.md) shows why a model ranking reversed, how to trace both results to their sources, and how to check and render the articles.
+
 This repository follows the questions in the order they developed. It includes positive results, negative results, mathematical derivations, later corrections, and experiments that were abandoned after analysis showed they would not answer the intended question.
 
 The current thread running through the work is a distinction that repeatedly matters:
