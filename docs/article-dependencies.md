@@ -1,5 +1,7 @@
 # Article dependencies and notebook identity
 
+[Follow the 005–007 example](architecture-guide.md) to see how one result leads to separate experimental and mathematical questions.
+
 The `depends_on` field names conceptual prerequisites. It does not encode every
 background citation or the next article in publication order. A root means no
 prerequisite is declared within this collection; it does not mean the argument
