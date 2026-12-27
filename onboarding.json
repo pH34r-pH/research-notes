@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "kind": "brownfield-onboarding-record",
+  "repository": "pH34r-pH/research-notes",
+  "baseline_revision": "3d056fe88088d15fce17a31f23245e3325be08d9",
+  "areas": [
+    {
+      "feature_id": "claim-evidence",
+      "paths": [
+        "scripts/claim_evidence.py"
+      ]
+    }
+  ],
+  "requirements": {
+    "claim-evidence#CE-FR-001": {
+      "sources": [
+        {
+          "kind": "documentation",
+          "reference": "README.md"
+        },
+        {
+          "kind": "code",
+          "reference": "scripts/claim_evidence.py"
+        }
+      ]
+    },
+    "claim-evidence#CE-FR-002": {
+      "sources": [
+        {
+          "kind": "documentation",
+          "reference": "README.md"
+        },
+        {
+          "kind": "code",
+          "reference": "scripts/claim_evidence.py"
+        }
+      ]
+    },
+    "claim-evidence#CE-FR-003": {
+      "sources": [
+        {
+          "kind": "documentation",
+          "reference": "README.md"
+        },
+        {
+          "kind": "code",
+          "reference": "scripts/claim_evidence.py"
+        }
+      ]
+    },
+    "claim-evidence#CE-FR-004": {
+      "sources": [
+        {
+          "kind": "documentation",
+          "reference": "README.md"
+        },
+        {
+          "kind": "code",
+          "reference": "scripts/claim_evidence.py"
+        }
+      ]
+    },
+    "claim-evidence#CE-FR-005": {
+      "sources": [
+        {
+          "kind": "documentation",
+          "reference": "README.md"
+        },
+        {
+          "kind": "code",
+          "reference": "scripts/claim_evidence.py"
+        }
+      ]
+    },
+    "claim-evidence#CE-FR-006": {
+      "sources": [
+        {
+          "kind": "documentation",
+          "reference": "README.md"
+        },
+        {
+          "kind": "code",
+          "reference": "scripts/claim_evidence.py"
+        }
+      ]
+    },
+    "claim-evidence#CE-FR-007": {
+      "sources": [
+        {
+          "kind": "documentation",
+          "reference": "README.md"
+        },
+        {
+          "kind": "code",
+          "reference": "scripts/claim_evidence.py"
+        }
+      ]
+    },
+    "claim-evidence#CE-FR-008": {
+      "sources": [
+        {
+          "kind": "documentation",
+          "reference": "README.md"
+        },
+        {
+          "kind": "code",
+          "reference": "scripts/claim_evidence.py"
+        }
+      ]
+    },
+    "claim-evidence#CE-FR-009": {
+      "sources": [
+        {
+          "kind": "documentation",
+          "reference": "README.md"
+        },
+        {
+          "kind": "code",
+          "reference": "scripts/claim_evidence.py"
+        }
+      ]
+    },
+    "claim-evidence#CE-FR-010": {
+      "sources": [
+        {
+          "kind": "documentation",
+          "reference": "README.md"
+        },
+        {
+          "kind": "code",
+          "reference": "scripts/claim_evidence.py"
+        }
+      ]
+    },
+    "claim-evidence#CE-SC-001": {
+      "sources": [
+        {
+          "kind": "documentation",
+          "reference": "build/claim-evidence/tests.md"
+        }
+      ]
+    }
+  },
+  "known_defects": [],
+  "oracle": [
+    {
+      "case": "CE-001",
+      "requirements": [
+        "claim-evidence#CE-FR-001",
+        "claim-evidence#CE-SC-001"
+      ],
+      "expected_source": "accepted-spec"
+    },
+    {
+      "case": "CE-002",
+      "requirements": [
+        "claim-evidence#CE-FR-002",
+        "claim-evidence#CE-SC-001"
+      ],
+      "expected_source": "accepted-spec"
+    },
+    {
+      "case": "CE-003",
+      "requirements": [
+        "claim-evidence#CE-FR-003",
+        "claim-evidence#CE-SC-001"
+      ],
+      "expected_source": "adopted-existing-test",
+      "reference": "scripts/test_validate_publication.py::test_claim_contract_rejects_missing_premise_moving_proof_and_unlinked_experiment"
+    },
+    {
+      "case": "CE-004",
+      "requirements": [
+        "claim-evidence#CE-FR-004",
+        "claim-evidence#CE-SC-001"
+      ],
+      "expected_source": "accepted-spec"
+    },
+    {
+      "case": "CE-005",
+      "requirements": [
+        "claim-evidence#CE-FR-005",
+        "claim-evidence#CE-SC-001"
+      ],
+      "expected_source": "accepted-spec"
+    },
+    {
+      "case": "CE-006",
+      "requirements": [
+        "claim-evidence#CE-FR-006",
+        "claim-evidence#CE-SC-001"
+      ],
+      "expected_source": "adopted-existing-test",
+      "reference": "scripts/test_validate_publication.py::test_claim_contract_rejects_missing_premise_moving_proof_and_unlinked_experiment"
+    },
+    {
+      "case": "CE-007",
+      "requirements": [
+        "claim-evidence#CE-FR-007",
+        "claim-evidence#CE-SC-001"
+      ],
+      "expected_source": "accepted-spec"
+    },
+    {
+      "case": "CE-008",
+      "requirements": [
+        "claim-evidence#CE-FR-008",
+        "claim-evidence#CE-SC-001"
+      ],
+      "expected_source": "adopted-existing-test",
+      "reference": "scripts/test_validate_publication.py::test_claim_contract_rejects_missing_premise_moving_proof_and_unlinked_experiment"
+    },
+    {
+      "case": "CE-009",
+      "requirements": [
+        "claim-evidence#CE-FR-009",
+        "claim-evidence#CE-SC-001"
+      ],
+      "expected_source": "adopted-existing-test",
+      "reference": "scripts/test_validate_publication.py::test_claim_contract_rejects_missing_premise_moving_proof_and_unlinked_experiment (+1 more)"
+    },
+    {
+      "case": "CE-010",
+      "requirements": [
+        "claim-evidence#CE-FR-010",
+        "claim-evidence#CE-SC-001"
+      ],
+      "expected_source": "adopted-existing-test",
+      "reference": "scripts/test_validate_publication.py::test_impact_compares_proof_digest_to_proof_digest (+2 more)"
+    }
+  ],
+  "acceptance": {
+    "state": "candidate"
+  },
+  "initial_gaps": [],
+  "spec_kit_layout": null
+}
