@@ -7,6 +7,8 @@
 
 **An evolving research record on representation, geometry, information, and computation in neural systems.**
 
+[**Architecture and first use**](docs/architecture-guide.md) shows why a model ranking reversed, how to trace both results to their sources, and how to check and render the articles.
+
 This repository follows the questions in the order they developed. It includes positive results, negative results, mathematical derivations, later corrections, and experiments that were abandoned after analysis showed they would not answer the intended question.
 
 The current thread running through the work is a distinction that repeatedly matters:
@@ -95,6 +97,6 @@ Mature public narratives link to exact Experiment Compiler identities rather tha
 Research Notes remains the chronological/expository source. It may link the immutable DOI/release after publication, but does not rebuild the package or infer scientific status from archival metadata.
 ## Article reading and reproducible rendering
 
-See [Reading the research evidence](reference/reading-evidence.md) for review status, dates, qualifications, and replay boundaries, and [Article dependencies](docs/article-dependencies.md) for the conceptual reading map.
+See [Reading the research evidence](reference/reading-evidence.md) for review status, dates, qualifications, and replay boundaries, and [Article dependencies](docs/article-dependencies.md) for the conceptual reading map. Before advancing publication pins, check the [exact article and Compiler candidate](docs/compiler-candidate.md).
 
 The locked MyST 1.11 renderer uses the article-theme v1 interface. `myst.yml` pins the v1.4.1 theme archive to commit `4acce1eba558b301c2aadca99a7804aa6e294e1e`; the mutable theme default moved to v2 and is incompatible with this renderer. Upgrade the renderer and theme together and validate static HTML plus all publication exports.

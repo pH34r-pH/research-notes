@@ -16,7 +16,7 @@ This page connects mathematical results used in the research notes to their publ
 
 ## LIB-SPH-003 / FRM-000021 — scale-invariant loss geometry
 
-**Statement.** Composing a differentiable loss through normalization removes first-order radial sensitivity. The library also proves exact identities for normalized tangent updates and their angular scaling.
+**Statement.** Let `x` be nonzero and let the loss be differentiable at the normalized point `x / ||x||`. Composing this loss with exact normalization removes first-order radial sensitivity at `x`. For a step orthogonal to `x`, the initial angular velocity scales with inverse radius. An inverse-square factor requires an additional inverse-radius scaling in the step itself.
 
 **Research use.** These results separate consequences that follow directly from normalization from stronger claims about optimization or learning dynamics.
 
@@ -63,7 +63,7 @@ dtype, cutoff and mask policy, and eligible population. [Applicability record](h
 
 ## FRM-000149 — composition and gradient boundaries
 
-**Statement.** The public library records conditions under which radial annihilation survives or fails to survive composition with surrounding maps, together with exact gradient identities for differentiable losses composed with normalization.
+**Statement.** Suppose a producer has derivative `J` and nonzero output `y`. Exact normalization of that output removes an input perturbation `v` to first order exactly when `J v` lies in the span of `y`. The gradient identities for a loss composed with normalization require the corresponding gradient at the normalized point.
 
 **Research use.** These are boundary results: they prevent a true statement about the normalization operator from being applied automatically to an entire learned recurrence.
 
